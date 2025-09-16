@@ -1,0 +1,4 @@
+vehicle_id,capacity_kg,max_shift_min,start_time
+T1,1200,360,06:00
+T2,1000,360,06:00
+T3,800,360,06:00

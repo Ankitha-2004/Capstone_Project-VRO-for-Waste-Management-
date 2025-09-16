@@ -1,0 +1,293 @@
+vehicle_id,leg,leg_index,seq_in_leg,lat,lon
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,0,13.019069,77.5561667
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,1,13.0186464,77.5574696
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,2,13.01874,77.5576107
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,3,13.0187692,77.557677
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,4,13.0187824,77.557709
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,5,13.0186639,77.5581887
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,6,13.0182341,77.5588908
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,7,13.0188475,77.5589997
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,8,13.0190239,77.5590314
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,9,13.0195902,77.5600445
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,10,13.0196009,77.5601308
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,11,13.0197972,77.5603579
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,12,13.0199503,77.5604853
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,13,13.0199909,77.5605191
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,14,13.0200478,77.5605664
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,15,13.0202061,77.5607501
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,16,13.0203708,77.5609362
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,17,13.0203547,77.5611651
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,18,13.020287,77.5614899
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,19,13.020916,77.5616528
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,20,13.0208935,77.561721
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,21,13.0211181,77.5618135
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,22,13.0216973,77.5621098
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,23,13.0221057,77.5627237
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,24,13.0220993,77.5627443
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,25,13.0224125,77.5627331
+1,Depot (Yeshwanthpur Metro Station) -> Ramaiah College,0,26,13.0224934,77.5631314
+1,Ramaiah College -> Malleswaram 18th Cross,1,0,13.0224934,77.5631314
+1,Ramaiah College -> Malleswaram 18th Cross,1,1,13.0212539,77.5630533
+1,Ramaiah College -> Malleswaram 18th Cross,1,2,13.0207361,77.5627651
+1,Ramaiah College -> Malleswaram 18th Cross,1,3,13.0205317,77.5626606
+1,Ramaiah College -> Malleswaram 18th Cross,1,4,13.020271,77.5625344
+1,Ramaiah College -> Malleswaram 18th Cross,1,5,13.0199108,77.562319
+1,Ramaiah College -> Malleswaram 18th Cross,1,6,13.0195318,77.5620924
+1,Ramaiah College -> Malleswaram 18th Cross,1,7,13.0191785,77.5618146
+1,Ramaiah College -> Malleswaram 18th Cross,1,8,13.0171281,77.5605923
+1,Ramaiah College -> Malleswaram 18th Cross,1,9,13.0151584,77.5640534
+1,Ramaiah College -> Malleswaram 18th Cross,1,10,13.0142656,77.5654694
+1,Ramaiah College -> Malleswaram 18th Cross,1,11,13.0130571,77.5675183
+1,Ramaiah College -> Malleswaram 18th Cross,1,12,13.012214,77.5689774
+1,Ramaiah College -> Malleswaram 18th Cross,1,13,13.0120097,77.5692327
+1,Ramaiah College -> Malleswaram 18th Cross,1,14,13.0119422,77.5691785
+1,Ramaiah College -> Malleswaram 18th Cross,1,15,13.0119286,77.5690282
+1,Ramaiah College -> Malleswaram 18th Cross,1,16,13.0086218,77.5691594
+1,Ramaiah College -> Malleswaram 18th Cross,1,17,13.0078881,77.5691776
+1,Ramaiah College -> Malleswaram 18th Cross,1,18,13.0078601,77.5691783
+1,Ramaiah College -> Malleswaram 18th Cross,1,19,13.0073057,77.5691921
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,0,13.0073057,77.5691921
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,1,13.0073285,77.5687447
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,2,13.0073589,77.5681333
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,3,13.0073832,77.5676446
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,4,13.0074029,77.5672467
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,5,13.0074057,77.56719
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,6,13.0074306,77.5666883
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,7,13.0074668,77.5659598
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,8,13.0074885,77.5655231
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,9,13.0074944,77.5654043
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,10,13.0075061,77.5651688
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,11,13.007513,77.5650301
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,12,13.007564,77.5640033
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,13,13.0080972,77.5636892
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,14,13.0082702,77.5635873
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,15,13.0089426,77.5631913
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,16,13.0096306,77.5627869
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,17,13.0115424,77.5616633
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,18,13.0142269,77.5601155
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,19,13.0146397,77.5598714
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,20,13.0175368,77.5582384
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,21,13.0184572,77.5577197
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,22,13.01874,77.5576107
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,23,13.019164,77.557102
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,24,13.0193113,77.5568421
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,25,13.0196199,77.5562886
+1,Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),2,26,13.019069,77.5561667
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,0,13.019069,77.5561667
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,1,13.0186464,77.5574696
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,2,13.01874,77.5576107
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,3,13.0187692,77.557677
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,4,13.0184864,77.5577887
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,5,13.0184572,77.5577197
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,6,13.017567,77.5571406
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,7,13.0170903,77.5568102
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,8,13.0157122,77.5557147
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,9,13.0156655,77.5556363
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,10,13.0155238,77.5553641
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,11,13.0154141,77.5549852
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,12,13.0189101,77.5532036
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,13,13.0198734,77.5528265
+2,Depot (Yeshwanthpur Metro Station) -> HMT Layout,0,14,13.0220942,77.5515535
+2,HMT Layout -> Mahalakshmi Layout,1,0,13.0220942,77.5515535
+2,HMT Layout -> Mahalakshmi Layout,1,1,13.0220594,77.5514735
+2,HMT Layout -> Mahalakshmi Layout,1,2,13.0222526,77.5512059
+2,HMT Layout -> Mahalakshmi Layout,1,3,13.021468,77.5507517
+2,HMT Layout -> Mahalakshmi Layout,1,4,13.0206769,77.5505669
+2,HMT Layout -> Mahalakshmi Layout,1,5,13.0203895,77.5500439
+2,HMT Layout -> Mahalakshmi Layout,1,6,13.0202489,77.5497149
+2,HMT Layout -> Mahalakshmi Layout,1,7,13.0188126,77.5503197
+2,HMT Layout -> Mahalakshmi Layout,1,8,13.0186941,77.5500725
+2,HMT Layout -> Mahalakshmi Layout,1,9,13.0183083,77.5492396
+2,HMT Layout -> Mahalakshmi Layout,1,10,13.0180474,77.5485857
+2,HMT Layout -> Mahalakshmi Layout,1,11,13.0174198,77.547089
+2,HMT Layout -> Mahalakshmi Layout,1,12,13.0158237,77.5472613
+2,HMT Layout -> Mahalakshmi Layout,1,13,13.0155545,77.5472176
+2,HMT Layout -> Mahalakshmi Layout,1,14,13.0153751,77.5471885
+2,HMT Layout -> Mahalakshmi Layout,1,15,13.0152015,77.5471396
+2,HMT Layout -> Mahalakshmi Layout,1,16,13.0150342,77.5470925
+2,HMT Layout -> Mahalakshmi Layout,1,17,13.0149813,77.5468894
+2,HMT Layout -> Mahalakshmi Layout,1,18,13.0149121,77.5466236
+2,HMT Layout -> Mahalakshmi Layout,1,19,13.0148199,77.5463971
+2,HMT Layout -> Mahalakshmi Layout,1,20,13.0146959,77.5460449
+2,HMT Layout -> Mahalakshmi Layout,1,21,13.0146644,77.5459713
+2,HMT Layout -> Mahalakshmi Layout,1,22,13.0145623,77.5457045
+2,HMT Layout -> Mahalakshmi Layout,1,23,13.0144753,77.5454732
+2,HMT Layout -> Mahalakshmi Layout,1,24,13.0152112,77.5453846
+2,Mahalakshmi Layout -> ISKCON Temple,2,0,13.0152112,77.5453846
+2,Mahalakshmi Layout -> ISKCON Temple,2,1,13.0144753,77.5454732
+2,Mahalakshmi Layout -> ISKCON Temple,2,2,13.0145623,77.5457045
+2,Mahalakshmi Layout -> ISKCON Temple,2,3,13.0146644,77.5459713
+2,Mahalakshmi Layout -> ISKCON Temple,2,4,13.0145129,77.5460287
+2,Mahalakshmi Layout -> ISKCON Temple,2,5,13.0143077,77.5461205
+2,Mahalakshmi Layout -> ISKCON Temple,2,6,13.0147051,77.5470419
+2,Mahalakshmi Layout -> ISKCON Temple,2,7,13.0146269,77.5470254
+2,Mahalakshmi Layout -> ISKCON Temple,2,8,13.0144452,77.5469871
+2,Mahalakshmi Layout -> ISKCON Temple,2,9,13.0143847,77.5469762
+2,Mahalakshmi Layout -> ISKCON Temple,2,10,13.0142555,77.5469509
+2,Mahalakshmi Layout -> ISKCON Temple,2,11,13.0140666,77.546914
+2,Mahalakshmi Layout -> ISKCON Temple,2,12,13.013677,77.5468774
+2,Mahalakshmi Layout -> ISKCON Temple,2,13,13.0127529,77.5468146
+2,Mahalakshmi Layout -> ISKCON Temple,2,14,13.0127424,77.5475468
+2,Mahalakshmi Layout -> ISKCON Temple,2,15,13.0127864,77.547869
+2,Mahalakshmi Layout -> ISKCON Temple,2,16,13.0124346,77.5479493
+2,Mahalakshmi Layout -> ISKCON Temple,2,17,13.0120994,77.5480182
+2,Mahalakshmi Layout -> ISKCON Temple,2,18,13.01198,77.5477925
+2,Mahalakshmi Layout -> ISKCON Temple,2,19,13.0118397,77.5475274
+2,Mahalakshmi Layout -> ISKCON Temple,2,20,13.0105065,77.5478008
+2,Mahalakshmi Layout -> ISKCON Temple,2,21,13.0093212,77.5475644
+2,Mahalakshmi Layout -> ISKCON Temple,2,22,13.0092137,77.5475452
+2,Mahalakshmi Layout -> ISKCON Temple,2,23,13.0089126,77.547489
+2,Mahalakshmi Layout -> ISKCON Temple,2,24,13.0087798,77.5481153
+2,Mahalakshmi Layout -> ISKCON Temple,2,25,13.0083579,77.5480331
+2,Mahalakshmi Layout -> ISKCON Temple,2,26,13.0078551,77.5479338
+2,Mahalakshmi Layout -> ISKCON Temple,2,27,13.0078293,77.5480796
+2,Mahalakshmi Layout -> ISKCON Temple,2,28,13.0077937,77.5482691
+2,Mahalakshmi Layout -> ISKCON Temple,2,29,13.0077635,77.548431
+2,Mahalakshmi Layout -> ISKCON Temple,2,30,13.0077262,77.5485686
+2,Mahalakshmi Layout -> ISKCON Temple,2,31,13.0077186,77.5485965
+2,Mahalakshmi Layout -> ISKCON Temple,2,32,13.0076813,77.5488161
+2,Mahalakshmi Layout -> ISKCON Temple,2,33,13.0064871,77.5487398
+2,Mahalakshmi Layout -> ISKCON Temple,2,34,13.0067216,77.5492002
+2,Mahalakshmi Layout -> ISKCON Temple,2,35,13.006823,77.5493992
+2,Mahalakshmi Layout -> ISKCON Temple,2,36,13.0069006,77.5495515
+2,Mahalakshmi Layout -> ISKCON Temple,2,37,13.0078842,77.5497139
+2,Mahalakshmi Layout -> ISKCON Temple,2,38,13.0088487,77.5499018
+2,ISKCON Temple -> Orion Mall,3,0,13.0088487,77.5499018
+2,ISKCON Temple -> Orion Mall,3,1,13.0106735,77.5500172
+2,ISKCON Temple -> Orion Mall,3,2,13.0105789,77.5499437
+2,ISKCON Temple -> Orion Mall,3,3,13.009616,77.5492637
+2,ISKCON Temple -> Orion Mall,3,4,13.0096685,77.5491621
+2,ISKCON Temple -> Orion Mall,3,5,13.0100602,77.5493583
+2,ISKCON Temple -> Orion Mall,3,6,13.0101142,77.5493907
+2,ISKCON Temple -> Orion Mall,3,7,13.0114848,77.5508788
+2,ISKCON Temple -> Orion Mall,3,8,13.0123486,77.5525156
+2,ISKCON Temple -> Orion Mall,3,9,13.0127459,77.5533834
+2,ISKCON Temple -> Orion Mall,3,10,13.0131211,77.55377
+2,ISKCON Temple -> Orion Mall,3,11,13.0134857,77.5539026
+2,ISKCON Temple -> Orion Mall,3,12,13.0133789,77.5542767
+2,ISKCON Temple -> Orion Mall,3,13,13.0126296,77.5544601
+2,ISKCON Temple -> Orion Mall,3,14,13.0097573,77.5544896
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,0,13.0097573,77.5544896
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,1,13.0085089,77.5545011
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,2,13.0088219,77.5552584
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,3,13.0089265,77.5555068
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,4,13.0090638,77.5558048
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,5,13.0091688,77.5560801
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,6,13.0093209,77.5564506
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,7,13.0093757,77.5565804
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,8,13.0094758,77.5568258
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,9,13.0094975,77.5568703
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,10,13.0095883,77.557093
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,11,13.0097424,77.5574143
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,12,13.0098807,77.5577216
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,13,13.0100371,77.5580084
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,14,13.0100669,77.5580635
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,15,13.0102652,77.5583801
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,16,13.0104755,77.5587024
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,17,13.0106691,77.5590386
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,18,13.0107601,77.5591873
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,19,13.0108835,77.5591228
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,20,13.0114077,77.5588968
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,21,13.0124249,77.5583525
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,22,13.0124815,77.558327
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,23,13.0127999,77.5581039
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,24,13.0128638,77.5580636
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,25,13.0129088,77.5581373
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,26,13.0142269,77.5601155
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,27,13.0146397,77.5598714
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,28,13.0175368,77.5582384
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,29,13.0184572,77.5577197
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,30,13.01874,77.5576107
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,31,13.019164,77.557102
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,32,13.0193113,77.5568421
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,33,13.0196199,77.5562886
+2,Orion Mall -> Depot (Yeshwanthpur Metro Station),4,34,13.019069,77.5561667
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,0,13.019069,77.5561667
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,1,13.0186464,77.5574696
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,2,13.01874,77.5576107
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,3,13.0187692,77.557677
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,4,13.0184864,77.5577887
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,5,13.0184572,77.5577197
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,6,13.017567,77.5571406
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,7,13.0170903,77.5568102
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,8,13.0157122,77.5557147
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,9,13.0156655,77.5556363
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,10,13.0155238,77.5553641
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,11,13.0154141,77.5549852
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,12,13.0189101,77.5532036
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,13,13.0188925,77.5531238
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,14,13.0190073,77.5530947
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,15,13.0192374,77.5517576
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,16,13.0194994,77.5518896
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,17,13.0190197,77.5507888
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,18,13.0188126,77.5503197
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,19,13.0186941,77.5500725
+3,Depot (Yeshwanthpur Metro Station) -> Yeswanthpur Railway Station,0,20,13.0179139,77.5497288
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,0,13.0179139,77.5497288
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,1,13.0186941,77.5500725
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,2,13.0188126,77.5503197
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,3,13.0202489,77.5497149
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,4,13.0205611,77.5495241
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,5,13.0220239,77.5497465
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,6,13.0223385,77.5491128
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,7,13.0228498,77.5481956
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,8,13.0232725,77.5474756
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,9,13.0235458,77.5470193
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,10,13.0246051,77.5472171
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,11,13.0250693,77.5463834
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,12,13.0253122,77.5459303
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,13,13.0263087,77.5442014
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,14,13.0263428,77.5441434
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,15,13.0286648,77.54004
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,16,13.0286877,77.5400001
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,17,13.0288673,77.539779
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,18,13.029212,77.5391672
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,19,13.0303393,77.5372469
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,20,13.0303891,77.5371664
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,21,13.0313476,77.5354357
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,22,13.0313706,77.535389
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,23,13.0322379,77.5336474
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,24,13.0323113,77.5335199
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,25,13.0327783,77.5327446
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,26,13.0314255,77.5320557
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,27,13.0312154,77.5319499
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,28,13.0311542,77.5319191
+3,Yeswanthpur Railway Station -> Peenya 2nd Stage,1,29,13.0316066,77.5308257
+3,Peenya 2nd Stage -> Goraguntepalya,2,0,13.0316066,77.5308257
+3,Peenya 2nd Stage -> Goraguntepalya,2,1,13.0334378,77.5316806
+3,Peenya 2nd Stage -> Goraguntepalya,2,2,13.0341203,77.5305597
+3,Peenya 2nd Stage -> Goraguntepalya,2,3,13.0345719,77.5296348
+3,Peenya 2nd Stage -> Goraguntepalya,2,4,13.0345966,77.5295747
+3,Peenya 2nd Stage -> Goraguntepalya,2,5,13.0346206,77.5295941
+3,Peenya 2nd Stage -> Goraguntepalya,2,6,13.0347901,77.5296742
+3,Peenya 2nd Stage -> Goraguntepalya,2,7,13.0347707,77.5297388
+3,Peenya 2nd Stage -> Goraguntepalya,2,8,13.0320897,77.5344673
+3,Peenya 2nd Stage -> Goraguntepalya,2,9,13.0319512,77.5347159
+3,Peenya 2nd Stage -> Goraguntepalya,2,10,13.0305198,77.5372402
+3,Peenya 2nd Stage -> Goraguntepalya,2,11,13.0304684,77.5373252
+3,Peenya 2nd Stage -> Goraguntepalya,2,12,13.0303022,77.5377179
+3,Peenya 2nd Stage -> Goraguntepalya,2,13,13.0298679,77.538489
+3,Peenya 2nd Stage -> Goraguntepalya,2,14,13.0289633,77.5400778
+3,Peenya 2nd Stage -> Goraguntepalya,2,15,13.0270022,77.5435414
+3,Peenya 2nd Stage -> Goraguntepalya,2,16,13.0267882,77.543901
+3,Peenya 2nd Stage -> Goraguntepalya,2,17,13.0281997,77.5448243
+3,Peenya 2nd Stage -> Goraguntepalya,2,18,13.0283714,77.5445137
+3,Peenya 2nd Stage -> Goraguntepalya,2,19,13.0285469,77.5441963
+3,Peenya 2nd Stage -> Goraguntepalya,2,20,13.0283068,77.5440613
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,0,13.0283068,77.5440613
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,1,13.0285469,77.5441963
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,2,13.0283714,77.5445137
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,3,13.0281997,77.5448243
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,4,13.0267882,77.543901
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,5,13.0265475,77.5443205
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,6,13.02652,77.5443688
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,7,13.0247066,77.547572
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,8,13.0244568,77.5480082
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,9,13.0190504,77.553303
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,10,13.0176439,77.5538666
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,11,13.0155055,77.5545382
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,12,13.0166867,77.5564859
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,13,13.0169297,77.5565567
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,14,13.0183944,77.5573265
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,15,13.0186464,77.5574696
+3,Goraguntepalya -> Depot (Yeshwanthpur Metro Station),3,16,13.019069,77.5561667

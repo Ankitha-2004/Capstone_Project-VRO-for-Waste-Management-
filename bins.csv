@@ -1,0 +1,11 @@
+bin_id,lat,lon,type,frequency,avg_load_kg
+B1,12.9715987,77.594566,market,daily,80
+B2,12.9728,77.5955,residential,alt,30
+B3,12.9740,77.5900,residential,every3,25
+B4,12.9680,77.5980,market,daily,90
+B5,12.9660,77.5920,residential,every3,20
+B6,12.9755,77.5990,commercial,daily,60
+B7,12.9685,77.5800,residential,alt,35
+B8,12.9790,77.5960,residential,every3,22
+B9,12.9820,77.5880,commercial,daily,70
+B10,12.9700,77.6000,residential,alt,28

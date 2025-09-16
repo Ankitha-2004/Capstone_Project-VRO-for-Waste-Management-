@@ -1,0 +1,4 @@
+vehicle_id,route,distance_km,load_kg,capacity_kg,utilization_percent
+1,Depot (Yeshwanthpur Metro Station) -> HMT Layout -> Peenya 2nd Stage -> Goraguntepalya -> Depot (Yeshwanthpur Metro Station),9.598,360,400,90.0
+2,Depot (Yeshwanthpur Metro Station) -> Orion Mall -> ISKCON Temple -> Mahalakshmi Layout -> Yeswanthpur Railway Station -> Depot (Yeshwanthpur Metro Station),7.585,307,400,76.75
+3,Depot (Yeshwanthpur Metro Station) -> Ramaiah College -> Malleswaram 18th Cross -> Depot (Yeshwanthpur Metro Station),5.628,240,400,60.0
